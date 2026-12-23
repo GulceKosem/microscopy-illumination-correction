@@ -1,0 +1,13 @@
+split,case,sum,count
+calibration,Constant,2,2
+calibration,Horizontal Band,2,2
+calibration,Irregular Band,2,2
+calibration,Local Background,0,2
+calibration,No Added Distortion,2,2
+calibration,real,4,4
+validation,Constant,2,2
+validation,Horizontal Band,2,2
+validation,Irregular Band,2,2
+validation,Local Background,0,2
+validation,No Added Distortion,2,2
+validation,real,4,4

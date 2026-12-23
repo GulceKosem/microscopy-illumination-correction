@@ -1,0 +1,52 @@
+# Python environments, caches and build artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+.streamlit/*
+!.streamlit/config.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+
+# Local microscopy data and exported frames
+/dataset/
+/uploads/
+*.tif
+*.tiff
+
+# Keep reproducible summaries, report illustrations and reusable calibration fields.
+/results/*
+!/results/final_evaluation/
+!/results/hybrid_correction/
+/results/hybrid_correction/*
+!/results/hybrid_correction/*.png
+!/results/hybrid_correction/Cy3_*_field.tif
+/results/final_evaluation/*
+!/results/final_evaluation/REPORT.md
+!/results/final_evaluation/*.csv
+!/results/final_evaluation/*_field.tif
+!/results/final_evaluation/*_ui.png
+!/results/final_evaluation/background.png
+!/results/final_evaluation/selection.png
+!/results/final_evaluation/Cy3_0015*.png

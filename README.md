@@ -27,7 +27,7 @@ Open the local URL printed by Streamlit. **General Image Correction** works with
 
 📊 **Project Presentation**
 
-[microscopy_Illumination_presentation.pdf](docs/microscopy_Illumination_presentation.pdf)
+[microscopy_Illumination_presentation.pdf](docs/microscopy_Illumination_presentation_3.pdf)
 
 ---
 

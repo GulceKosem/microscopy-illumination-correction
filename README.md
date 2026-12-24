@@ -19,6 +19,31 @@ python -m streamlit run app.py
 
 Open the local URL printed by Streamlit. **General Image Correction** works without the project dataset. Upload a frame, leave the method on **Automatic** and drag the divider to inspect the result. Choose **Manual** to override the recommendation.
 
+📄 **Project Report**
+
+[Gulce_Kosem_Project_Report.pdf](docs/Gulce_Kosem_Project_Report.pdf)
+
+---
+
+📊 **Project Presentation**
+
+[microscopy_Illumination_presentation.pdf](docs/microscopy_Illumination_presentation.pdf)
+
+---
+
+🗒️ **Research Poster**
+
+[research-poster.png](docs/research-poster.png)
+
+---
+
+🖥️ **User Interface**
+
+Launch the interactive microscopy illumination correction application:
+
+`streamlit run app.py`
+
+
 ## Two correction modes
 
 | Mode | Input | Illumination correction |
